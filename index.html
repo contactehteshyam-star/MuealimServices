@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muealim Services | Fiverr Growth Experts</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+section{
+    padding:100px 8%;
+}
+
+h1,h2,h3{
+    font-weight:700;
+}
+
+.btn{
+    padding:14px 30px;
+    border-radius:40px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.4s;
+    display:inline-block;
+}
+
+.btn-primary{
+    background:linear-gradient(45deg,#1DBF73,#18a65f);
+    color:#000;
+}
+
+.btn-primary:hover{
+    transform:scale(1.07);
+    box-shadow:0 0 25px #1DBF73;
+}
+
+.btn-outline{
+    border:2px solid #1DBF73;
+    color:#1DBF73;
+}
+
+.btn-outline:hover{
+    background:#1DBF73;
+    color:#000;
+}
+
+/* ===== TOP MOVING BAR ===== */
+.top-bar{
+    width:100%;
+    background:#1DBF73;
+    color:#000;
+    overflow:hidden;
+    white-space:nowrap;
+    position:fixed;
+    top:0;
+    z-index:1100;
+    font-weight:600;
+    padding:6px 0;
+}
+
+.marquee{
+    display:inline-block;
+    padding-left:100%;
+    animation:scroll-left 20s linear infinite;
+}
+
+@keyframes scroll-left{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-100%);}
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;
+    width:100%;
+    top:35px;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(15px);
+    background:rgba(0,0,0,0.6);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#1DBF73;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to right,#000,#121212);
+}
+
+.hero h1{
+    font-size:46px;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#1DBF73;
+}
+
+.hero p{
+    max-width:750px;
+    opacity:0.85;
+    margin-bottom:30px;
+}
+
+/* ===== SERVICES ===== */
+.services{
+    background:#141414;
+    text-align:center;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:18px;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(29,191,115,0.35);
+}
+
+.card i{
+    font-size:40px;
+    margin-bottom:15px;
+    color:#1DBF73;
+}
+
+.price{
+    margin:15px 0;
+    font-size:20px;
+    font-weight:bold;
+    color:#1DBF73;
+}
+
+/* ===== STATS BUTTON ===== */
+.stats{
+    text-align:center;
+    background:#111;
+    padding:60px 8%;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials{
+    background:#141414;
+    text-align:center;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.testimonial-card{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:18px;
+    transition:0.4s;
+}
+
+.testimonial-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(29,191,115,0.3);
+}
+
+.stars{
+    color:#1DBF73;
+    margin-bottom:10px;
+}
+
+/* ===== GOOGLE MEET ===== */
+.meet{
+    background:#111;
+    text-align:center;
+}
+
+.meet img{
+    width:80px;
+    margin:20px 0;
+}
+
+/* ===== FLOATING WHATSAPP ===== */
+.floating-whatsapp{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    background:#1DBF73;
+    color:#000;
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    font-size:26px;
+    box-shadow:0 0 20px #1DBF73;
+    z-index:1000;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0b0b0b;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <div class="marquee">
+        🚀 Fiverr Gig Ranking • Approved Accounts • Account Issues Solution • SEO Optimization • Reviews Boost • Google Meet Consultation • 4000+ Resolved Gigs • WhatsApp Support 24/7 •
+    </div>
+</div>
+
+<nav>
+    <div class="logo">Muealim Services</div>
+</nav>
+
+<section class="hero">
+    <h1>Grow Your Fiverr Business with <span>Mian Ehtesham Haider</span></h1>
+    <p>Professional Fiverr Account Creation, Gig Ranking & SEO Expert with Proven Strategy-Based Growth System.</p>
+    <a href="https://wa.me/923254094970" target="_blank" class="btn btn-primary">Start Now on WhatsApp</a>
+</section>
+
+<section class="services">
+    <h2>Main Fiverr Services</h2>
+
+    <div class="service-grid">
+
+        <div class="card">
+            <i class="fas fa-user-check"></i>
+            <h3>Approved Fiverr Accounts</h3>
+            <p>Verified & Ready-To-Work Account Setup.</p>
+            <div class="price">2000 PKR</div>
+            <a href="https://wa.me/923254094970" target="_blank" class="btn btn-outline">Order Now</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Standard Gig Rank</h3>
+            <p>Complete SEO Optimization & Ranking Strategy.</p>
+            <div class="price">3000 PKR</div>
+            <a href="https://wa.me/923254094970" target="_blank" class="btn btn-outline">Rank My Gig</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-crown"></i>
+            <h3>Premium Gig Rank</h3>
+            <p>Advanced Competitor Analysis + Full Gig Makeover.</p>
+            <div class="price">4500 PKR</div>
+            <a href="https://wa.me/923254094970" target="_blank" class="btn btn-outline">Premium Ranking</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-star"></i>
+            <h3>Fiverr Reviews</h3>
+            <p>High Quality Reviews – Cost Depends on Quantity & Value.</p>
+            <div class="price">Custom Pricing</div>
+            <a href="https://wa.me/923254094970" target="_blank" class="btn btn-outline">Get Reviews</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+    <h2>Our Achievements</h2>
+    <br>
+    <a href="https://wa.me/923254094970" target="_blank" class="btn btn-primary">
+        🚀 4000+ Resolved Gigs
+    </a>
+</section>
+
+<section class="testimonials">
+    <h2>Client Testimonials (Pakistan)</h2>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Meri gig first page par aa gai. Bohat professional service."</p><h4>- Ahmed Raza (Lahore)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Impressions 5x increase ho gaye. Highly recommended."</p><h4>- Fatima Khan (Karachi)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Google Meet session ne meri puri strategy change kar di."</p><h4>- Ali Hamza (Islamabad)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Account approval smoothly ho gaya. Trusted person."</p><h4>- Ayesha Malik (Multan)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Gig ranking fast hui aur clicks increase huay."</p><h4>- Usman Tariq (Faisalabad)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Reviews service bohat authentic thi."</p><h4>- Sana Ahmed (Rawalpindi)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Premium package worth every rupee."</p><h4>- Bilal Hussain (Sialkot)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"SEO optimization ne meri sales double kar di."</p><h4>- Hira Noor (Peshawar)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Complete Fiverr mentor for beginners."</p><h4>- Danish Ali (Hyderabad)</h4></div>
+
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"And many more successful clients across Pakistan..."</p><h4>- 4000+ Happy Clients</h4></div>
+
+    </div>
+</section>
+
+<section class="meet">
+    <h2>Book Live Google Meet Consultation</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Meet_icon_%282020%29.svg">
+    <p>If you have any query regarding gig ranking, impressions, account issues or SEO — just DM on WhatsApp. We review your gig LIVE and provide best strategy.</p>
+    <br>
+    <a href="https://wa.me/923254094970" target="_blank" class="btn btn-primary">Book Google Meet Now</a>
+</section>
+
+<footer>
+© 2026 Muealim Services | All Rights Reserved | Mian Ehtesham Haider
+</footer>
+
+<a href="https://wa.me/923254094970" target="_blank" class="floating-whatsapp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
